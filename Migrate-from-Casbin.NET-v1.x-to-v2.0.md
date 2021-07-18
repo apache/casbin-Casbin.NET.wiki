@@ -26,15 +26,17 @@
 
 - Now, all `RBAC API` , `Management API`, `RBAC API`, `RoleManager API` will **only** return `IEnumerable<string>`, Instead of  `List<string>`.
 
-## 3. Change class names
+## 3. Change type names
 
-- Replace class name according the list:
+- Replace type name according the list:
 
-  | **Before**         | **Now **    |
-  | ------------------ | ----------- |
-  | DefaultFileAdapter | FileAdapter |
+  | **Before**         | **Now **             |
+  | ------------------ | -------------------- |
+  | DefaultFileAdapter | FileAdapter          |
+  | Effect             | PolicyEffect         |
+  | PolicyEffectType   | EffectExpressionType |
 
-- Removed class list:
+- Removed type list:
 
   | **Removed**                                        | **Reason**                                   |
   | -------------------------------------------------- | -------------------------------------------- |
