@@ -15,7 +15,7 @@
 
 - Replace create APIs according list:
 
-  | **Before ** (`-`  means new API) | **Now**                     |
+  | **Before** (`-`  means new API) | **Now**                     |
   | -------------------------------- | --------------------------- |
   | Model.CreateDefault              | DefaultModel.Create         |
   | Model.CreateDefaultFromText      | DefaultModel.CreateFromText |
@@ -30,7 +30,7 @@
 
 - Replace type name according the list:
 
-  | **Before**         | **Now **             |
+  | **Before**         | **Now**             |
   | ------------------ | -------------------- |
   | DefaultFileAdapter | FileAdapter          |
   | Effect             | PolicyEffect         |
