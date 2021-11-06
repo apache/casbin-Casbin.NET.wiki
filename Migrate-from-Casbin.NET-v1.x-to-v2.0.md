@@ -8,6 +8,7 @@
   | ----------------------------- | ------------------- |
   | `NetCasbin.Abstractions`      | `Casbin`(preview1), `Casbin.<PartName>` (preview2) |
   | `NetCasbin.Persist.FileAdapter`| `Casbin.Adapter.File` |
+  | `NetCasbin.Extension`| `Casbin` |
 
 ## 2. Change specific types to interface
 
