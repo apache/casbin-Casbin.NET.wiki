@@ -1,5 +1,6 @@
 In order to make the language versions of Casbin always integrated. We always try to keep in sync between .NET and Go versions.
-**But it’s difficult for us to really update at the same time, we will use this issue is to track the differences.**
+
+**But it’s difficult for us to really update at the same time, we will use this doc to track the differences.**
 
 ## .NET version waiting
 - [ ] KeyMatch5 build function: https://github.com/casbin/casbin/issues/909
