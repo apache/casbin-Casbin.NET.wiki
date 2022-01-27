@@ -3,6 +3,7 @@ In order to make the language versions of Casbin always integrated. We always tr
 **But it’s difficult for us to really update at the same time, we will use this doc to track the differences.**
 
 ## .NET version waiting
+- [ ] "in" operator support: https://github.com/casbin/Casbin.NET/issues/197 (You can use the equivalent writing method of C#)
 - [ ] KeyMatch5 build function: https://github.com/casbin/casbin/issues/909
 - [ ] Prioritizing based on role and user hierarchy level: https://github.com/casbin/casbin/issues/831
 - [x] Load policy form array API: https://github.com/casbin/casbin/issues/886
