@@ -4,8 +4,9 @@ In order to make the language versions of Casbin always integrated. We always tr
 
 ## .NET version waiting
 - [ ] KeyMatch5 build function: https://github.com/casbin/casbin/issues/909
-- [ ] Load policy form array API: https://github.com/casbin/casbin/issues/886
-- [ ] Ignore all policies when matcher doesn't contain any match related to policy: https://github.com/casbin/casbin/issues/917
+- [ ] Prioritizing based on role and user hierarchy level: https://github.com/casbin/casbin/issues/831
+- [x] Load policy form array API: https://github.com/casbin/casbin/issues/886
+- [x] Ignore all policies when matcher doesn't contain any match related to policy: https://github.com/casbin/casbin/issues/917
 
 ## Go version waiting
 - [ ] Priority deny override models: https://github.com/casbin/Casbin.NET/issues/188
