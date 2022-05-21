@@ -9,6 +9,7 @@ In order to make the language versions of Casbin always integrated. We always tr
 - [x] Load policy form array API: https://github.com/casbin/casbin/issues/886
 - [x] Ignore all policies when matcher doesn't contain any match related to policy: https://github.com/casbin/casbin/issues/917
 - [ ] Refactor default role manager: https://github.com/casbin/casbin/pull/942
+- [ ] Avoid to clear model when exception thrown in LoadPolicy in IAdapter: https://github.com/casbin/casbin/issues/791
 
 ## Go version waiting
 - [ ] Priority deny override models: https://github.com/casbin/Casbin.NET/issues/188
