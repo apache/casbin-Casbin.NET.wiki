@@ -2,11 +2,11 @@
 
 - Replace `NetCasbin.*` to `Casbin.*`
 
-- Change other namespaces according list:
+- Change other namespaces according to list:
 
   | **Before**                    | **Now**             |
   | ----------------------------- | ------------------- |
-  | `NetCasbin.Abstractions`      | `Casbin.<PartName>` |
+  | `NetCasbin.Abstractions`      | removed |
   | `NetCasbin.Persist.FileAdapter`| `Casbin.Adapter.File` |
   | `NetCasbin.Extension`| `Casbin` |
 
