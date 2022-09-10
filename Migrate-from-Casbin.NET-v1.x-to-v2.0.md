@@ -59,9 +59,6 @@
   | enforcer.GetEffector()           | enfocer.Effector          |
   | enforcer.GetAdapter()            | enfocer.Adapter           |
   | enforcer.GetWatcher()            | enfocer.Watcher           |
-  | _                                | enfocer.RoleManager       |
-  | _                                | enfocer.ExpressionHandler |
-  | _                                | enfocer.PolicyManager     |
 
 - Replace Obsolete APIs:
 
