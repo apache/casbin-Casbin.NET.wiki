@@ -18,12 +18,11 @@
 
   | **Before** (`-`  means new API) | **Now**                     |
   | -------------------------------- | --------------------------- |
-  | Model.CreateDefault              | DefaultModel.Create         |
+  | Model.CreateDefault              | DefaultModel.Create/ new DefaultModel       |
   | Model.CreateDefaultFromText      | DefaultModel.CreateFromText |
   | Model.CreateDefaultFromFile      | DefaultModel.CreateFromFile |
-  | new Config                       | DefaultConfig.Create        |
-  | new Policy                       | DefaultPolicy.Create        |
-  | -                                | DefaultEnforcer.Create      |
+  | new Config                       | new DefaultConfig |
+  | new Policy                       | -        |
 
 - Now, all `RBAC API` , `Management API`, `RBAC API`, `RoleManager API` will **only** return `IEnumerable<string>`, Instead of  `List<string>`.
 
