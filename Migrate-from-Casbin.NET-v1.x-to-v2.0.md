@@ -18,7 +18,7 @@
 
   | **Before** (`-`  means new API) | **Now**                     |
   | -------------------------------- | --------------------------- |
-  | Model.CreateDefault              | DefaultModel.Create/ new DefaultModel       |
+  | Model.CreateDefault              | DefaultModel.Create/new DefaultModel       |
   | Model.CreateDefaultFromText      | DefaultModel.CreateFromText |
   | Model.CreateDefaultFromFile      | DefaultModel.CreateFromFile |
   | new Config                       | new DefaultConfig |
