@@ -7,7 +7,7 @@
   | **Before**                    | **Now**             |
   | ----------------------------- | ------------------- |
   | `NetCasbin.Abstractions`      | Removed |
-  | `NetCasbin.Persist.FileAdapter`| `Casbin.Adapter.File` |
+  | `NetCasbin.Persist`| `Casbin.Persist.Adapter.File` |
   | `NetCasbin.Extension`| `Casbin` |
 
 ## 2. Change specific types to interface
@@ -19,12 +19,12 @@
   | **Before** (`-`  means new API) | **Now**                     |
   | -------------------------------- | --------------------------- |
   | Model.CreateDefault              | DefaultModel.Create/new DefaultModel       |
-  | Model.CreateDefaultFromText      | DefaultModel.CreateFromText |
-  | Model.CreateDefaultFromFile      | DefaultModel.CreateFromFile |
+  | Model.CreateDefaultFromText      | DefaultModel.CreateFromText/ DefaultModel.NewModelFromText |
+  | Model.CreateDefaultFromFile      | DefaultModel.CreateFromFile/ DefaultModel.NewModelFromFile |
   | new Config                       | new DefaultConfig |
   | new Policy                       | -        |
 
-- Now, all `RBAC API` , `Management API`, `RBAC API`, `RoleManager API` will **only** return `IEnumerable<string>`, Instead of  `List<string>`.
+- Now, all `RBAC API` , `Management API`, `RBAC API`, `RoleManager API` will **only** return `IEnumerable<string>` instead of  `List<string>`.
 
 ## 3. Change type names
 
@@ -44,7 +44,7 @@
   | InternalEnforcer                                   | APIs as extension methods                    |
   | ManagementEnforcer / IManagementEnforcer           | APIs as extension methods                    |
   | Model                                              | Migrate to `DefaultModel` and add `IModel`   |
-  | Policy                                             | Migrate to `DefaultPolicy` and add `IPolicy` |
+  | Policy                                             | Unused                                        |
   | AbstractFunction / IPMatchFunc / KeyMatch2Func ... | Unused                                       |
   | FunctionUtility                                    | Unused                                       |
 
@@ -77,9 +77,9 @@
     CoreEnforcer.NewModelFromText(string text);
     CoreEnforcer.NewModelFromFile(string fileName);
     // Replacement
-    DefaultModel.Create();
-    DefaultModel.CreateFromText(string text);
-    DefaultModel.CreateFromFile(string fileName);
+    DefaultModel.NewModel();
+    DefaultModel.NewModelFromText(string text);
+    DefaultModel.NewModelFromFile(string fileName);
     ```
   
   - RoleManager
@@ -99,6 +99,5 @@
     public void DeleteLink(string name1, string name2, string domain = null);
     ```
     
-
 **Now, you can enjoy the v2.0 version and welcome to open an issue if you have any questions!**
 
