@@ -6,7 +6,7 @@
 
   | **Before**                    | **Now**             |
   | ----------------------------- | ------------------- |
-  | `NetCasbin.Abstractions`      | Removed |
+  | `NetCasbin.Abstractions`      | Casbin |
   | `NetCasbin.Persist`| `Casbin.Persist.Adapter.File` |
   | `NetCasbin.Util`| `Casbin.Functions` |
   | `NetCasbin.Extension`| `Casbin` |
